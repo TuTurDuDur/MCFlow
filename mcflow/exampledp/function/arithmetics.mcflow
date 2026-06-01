@@ -1,0 +1,7 @@
+# WIP : int vars with scores
+int a = 0
+int b = 3
+
+a += b+2
+
+a, b = b, a

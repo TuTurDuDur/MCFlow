@@ -1,0 +1,6 @@
+IF (entity @e[type=creeper]) AND NOT (block ~ ~ ~ grass_block):
+    kill
+ELIF (entity @s[type=player]):
+    say yoooo
+ELSE:
+    say nooooo

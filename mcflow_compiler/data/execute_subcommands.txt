@@ -1,0 +1,10 @@
+align
+anchored
+as
+at
+facing
+in
+on
+positioned
+rotated
+summon

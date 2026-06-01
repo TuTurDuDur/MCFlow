@@ -1,0 +1,11 @@
+TAGS : #tick
+
+# Les mots clefs sont implicites dans les execute
+as @e[type=creeper] at @s:
+    say Hello player!
+    as @p:
+        say Creeper ? Oooh man
+
+    summon cat : say Surprise surprise !
+    say Oooh nooo
+    kill

@@ -1,0 +1,8 @@
+# Le bloc SEQUENCE c'est comme une fonction récursive, le CALLSELF l'appelle. 
+# Sinon CALLPARENT peut appeler la SEQUENCE superieure quand t'en as plusieurs qui sont embedded, et même CALLPARENT 2 par exemple pour appeler le parent du parent
+
+SEQUENCE:
+    scoreboard players remove @s mcflow.system 1
+    setblock ~ ~ ~ dirt
+    IF NOT (score @s mcflow.system matches ..0): positioned ~ ~1 ~ : CALLSELF
+    ELSE : say Finished !

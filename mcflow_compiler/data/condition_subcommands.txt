@@ -1,0 +1,11 @@
+biome
+block
+blocks
+data
+dimension
+entity
+function
+items
+loaded
+predicate
+score
